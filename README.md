@@ -51,13 +51,13 @@
 | 20 октября | Семинар 07 | Библиотеки для ускорения инференса | [Ноутбук](./Seminars/07-Batching-And-Inference/07-inference-frameworks.ipynb) | ¯\\\_(ツ)\_/¯  |
 | 27 октября | Лекция 08 | Работа с большими моделями на одной GPU | [Презентация](./Seminars/08-Large-Models/08-large-models.pdf) | [Работа с большими моделями на одной GPU](./Tasks/task5/task5.ipynb)  |
 | 27 октября | Семинар 08 | Граф вычислений с точки зрения эффективности | [Часть 1](./Seminars/08-Large-Models/08-optimizers-memory.ipynb), [Часть 2](./Seminars/08-Large-Models/08-cuda-streams.ipynb), [Часть 3](./Seminars/08-Large-Models/08-autograd-function.ipynb) | ¯\\\_(ツ)\_/¯  |
-| 3 ноября | Лекция 09 | Операция All-Reduce, DDP | - | ¯\\\_(ツ)\_/¯ |
+| 3 ноября | Лекция 09 | Операция All-Reduce, DDP | [Презентация](./Seminars/09-All-Reduce/09-ddp-allreduce.pdf) | ¯\\\_(ツ)\_/¯ |
 | 3 ноября | Семинар 09 | Основы torch.distributed | - | - |
-| 10 ноября | Лекция 10 | Fully Sharded Data Parallel | - | ¯\\\_(ツ)\_/¯  |
-| 10 ноября | Семинар  10 | All-Reduce на torch.distributed | - | [Context Parallelism](./Tasks/task6/README.md)  |
-| 17 ноября | Лекция 11 | GPU Clusters | - | [FSDP from scratch](./Tasks/task7/README.md)  |
-| 24 ноября | Лекция 12 | Другие виды параллелизма: Tensor & Sequence Parallelism, MoE | - | ¯\\\_(ツ)\_/¯  |
-| 24 ноября | Семинар 12 | DTensor, Tensor Parallel | - | ¯\\\_(ツ)\_/¯  |
+| 10 ноября | Лекция 10 | Fully Sharded Data Parallel | [Презентация](./Seminars/10-FSDP/10-fsdp.pdf) | ¯\\\_(ツ)\_/¯  |
+| 10 ноября | Семинар 10 | FSDP2 изнутри | [Презентация](./Seminars/10-FSDP/10-fsdp2-seminar.pdf) | [Context Parallelism](./Tasks/task6/README.md)  |
+| 17 ноября | Лекция 11 | GPU Clusters | [Презентация](./Seminars/11-GPU-Clusters/11-gpu-clusters.pdf) | [FSDP from scratch](./Tasks/task7/README.md)  |
+| 24 ноября | Лекция 12 | Другие виды параллелизма: Tensor, Context, Expert и Pipeline Parallelism | [Презентация](./Seminars/12-Parallelisms/12-parallelisms.pdf) | ¯\\\_(ツ)\_/¯  |
+| 24 ноября | Семинар 12 | Параллелизмы в коде: DeviceMesh, TP, CP, EP, PP | [Презентация](./Seminars/12-Parallelisms/12-parallelisms-seminar.pdf) | ¯\\\_(ツ)\_/¯  |
 | 1 декабря | Лекция 13 | AutoML | - | ¯\\\_(ツ)\_/¯  |
 | 1 декабря | Семинар 13 | Neural Architecture Search | - | ¯\\\_(ツ)\_/¯  |
 | 8 декабря | Лекция 14 | RL-инфраструктура | - | ¯\\\_(ツ)\_/¯  |
